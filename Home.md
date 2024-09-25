@@ -7,8 +7,6 @@ Balloon is a fun project that will blow you away. It is inspired by and based on
 
 ![Shield Standard](https://github.com/user-attachments/assets/d4e93827-6c9f-4b4c-9805-e9173a786f92)<br>
 
-![Shield Optional Servo Pwr Ctrl](https://github.com/user-attachments/assets/78458ee0-3328-4aae-b68b-ac1c2d743b47)<br>
-
 ## Optional Servo Power Control
 Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
 This caused the balloon, when present, to pop more often than not.<br>
@@ -18,6 +16,7 @@ The 2N7000 is an N-channel MOSFET and can be used as a switch in the ground lead
 I put one in the ground connection to the Servo and connected the D10 pin to the gate (G). 
 Ground is connected to Source (S) and the servo's ground lead is connected to Drain (D) as shown in the diagram.<br>
 In the software the Servo is now switched on just before detonation.<br>
-
+The connections in the shield for this option are just a little bit different from the one without:<br>
+![Shield Optional Servo Pwr Ctrl](https://github.com/user-attachments/assets/78458ee0-3328-4aae-b68b-ac1c2d743b47)<br>
 
 
