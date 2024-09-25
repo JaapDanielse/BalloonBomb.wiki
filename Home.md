@@ -20,7 +20,8 @@ Balloon is a fun project that will blow you away. It is inspired by and based on
 * Double adhesive tape
 * Balloons
 * A pin
-* Pinheaders
+* Pin headers
+* Female pin headers
 * 2N7000 FET (optional)
 * Insulation Tape
 * Shrink tube
