@@ -5,24 +5,25 @@ Balloon is a fun project that will blow you away. It is inspired by and based on
 
 
 ## Material List
-
-* Arduino Uno R3<br>
-* Arduino Uno Prototype PCB board.<br>
-* Push Button<br>
-* Piezo buzzer<br>
-* TM1650 Display I2C module<br>
-* SG90 Micro Servo 9g<br>
-* 2 x 2 Slot AA Battery Case or 4 Slot AA Battery Case<br>
-* 5 x multi colored banana plug with sockets<br> 
-* Project Box approx. 100 x 60 x 30 mm.<br>
-* Kitchen Trash Bin about 10 liter<br>
-* Wires<br>
-* Tie-wraps<br>
-* Double adhesive tape<br>
-* Balloons<br>
-* A pin<br>
-* Pinheaders<br>
-* 2N7000 FET (optional)<br>
+* Arduino Uno R3
+* Arduino Uno Prototype PCB board
+* Push Button
+* Piezo buzzer
+* TM1650 Display I2C module
+* SG90 Micro Servo 9g
+* 2 x 2 Slot AA Battery Case or 4 Slot AA Battery Case
+* 5 x multi colored banana plug with sockets 
+* Project Box approx. 100 x 60 x 30 mm.
+* Kitchen Trash Bin about 10 liter
+* Wires
+* Tie-wraps
+* Double adhesive tape
+* Balloons
+* A pin
+* Pinheaders
+* 2N7000 FET (optional)
+* Insulation Tape
+* Shrink tube
 
 
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
