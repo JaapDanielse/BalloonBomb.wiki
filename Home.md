@@ -22,7 +22,7 @@ Balloon is a fun project that will blow you away. It is inspired by and based on
 * Balloons<br>
 * A pin<br>
 * Pinheaders<br>
-
+* 2N7000 FET (optional)<br>
 
 
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
