@@ -11,10 +11,13 @@ Balloon is a fun project that will blow you away. It is inspired by and based on
 
 ## Optional Servo Power Control
 Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
-This caused the balloon, when present, to pop more often than not.
-Now is easy to avoid this problem by powering up first and blowing up the balloon later but is didn't like it and I had some 2N7000 FET's lying around.
-The 2N7000 is an N-channel MOSFET and can be used as a switch in the ground lead. 
-I put one in the ground connection to the Servo and connected the D10 pin to the gate (G). Ground is connected to Source (S) and the servo's ground lead is connected to Drain (D). In the software the Servo is now switched on just before detonation.
+This caused the balloon, when present, to pop more often than not.<br>
+Now is easy to avoid this problem by powering up first and blowing up the balloon later.<br>
+But I didn't like it and I had some 2N7000 FET's lying around.<br>
+The 2N7000 is an N-channel MOSFET and can be used as a switch in the ground lead.<br>
+I put one in the ground connection to the Servo and connected the D10 pin to the gate (G). 
+Ground is connected to Source (S) and the servo's ground lead is connected to Drain (D) as shown in the diagram.<br>
+In the software the Servo is now switched on just before detonation.<br>
 
 
 
