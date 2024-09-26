@@ -1,7 +1,17 @@
 # Balloon Bomb
 ![BaloonBombS](https://github.com/user-attachments/assets/1338bd38-ee01-40ba-854b-d32ad8701a5a)<br>
-Balloon is a fun project that will blow you away. It is inspired by and based on the popular online game "Keep talking and Nobody Explodes" but with a physical bomb you can build yourself.<br>
+Balloon Bomb is a fun project that will blow you away. It is inspired by and based on the popular online game "Keep talking and Nobody Explodes" but with a physical bomb you can build yourself.<br>
+The bomb has as “explosive” a balloon that is punctured by a pin if time has expired or too many mistakes have been made.<br>
+To disarm the bomb must be connected to a PC where the "Timed Explosive Device Analyzer" runs.<br>
+This actually is another project of mine called VirtualPanel which provides a user interface to the Arduino running on Windows.
 
+The bomb must be defused by teamwork.<br>
+One or two of the participants sit with the PC and the bomb and the other team members, at a distance, hold the defusion manual.<br>
+The game is mainly about communicating efficiently. The participants at the PC and bomb indicate which module is to be
+played, and the participants with the manual then look up what is to be done and tell that to the players at the PC and bomb.<br>
+The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
+
+## Construction
 
 
 ## Material List
