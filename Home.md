@@ -12,6 +12,9 @@ played, and the participants with the manual then look up what is to be done and
 The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
 
 ## Construction
+The basis of the bomb is a plastic kitchen trash bin of about 9 liters.<br>
+The exact make or size is not important as long a balloon blown up inside presses against the sides.<br>
+I just used an old bin I had sitting idly somewhere.
 
 
 ## Material List
@@ -24,7 +27,7 @@ The timer starts at a high number but as soon as the bomb is connected to the PC
 * 2 x 2 Slot AA Battery Case or 4 Slot AA Battery Case
 * 5 x multi colored banana plug with sockets 
 * Project Box approx. 100 x 60 x 30 mm.
-* Kitchen Trash Bin about 10 liter
+* Kitchen Trash Bin about 9 liter
 * Wires
 * Tie-wraps
 * Double adhesive tape
