@@ -12,9 +12,11 @@ played, and the participants with the manual then look up what is to be done and
 The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
 
 ## Construction
-The basis of the bomb is a plastic kitchen trash bin of about 9 liters.<br>
+The basis of the bomb is a plastic kitchen trash bin of about 9 or 10 liters.<br>
 The exact make or size is not important as long a balloon blown up inside presses against the sides.<br>
 I just used an old bin I had sitting idly somewhere.
+Next we need an Arduino UNO and a prototype PCB board.
+It is up to you how to mount this on the bin. I used standoff's and screws but I think ty-wraps would also work.<br>
 
 
 ## Material List
@@ -39,6 +41,8 @@ I just used an old bin I had sitting idly somewhere.
 * Insulation Tape
 * Shrink tube
 * 4 Standoff's, nuts, screws
+* Power plug
+
 
 
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
