@@ -12,12 +12,15 @@ played, and the participants with the manual then look up what is to be done and
 The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
 
 ## Construction
+Building this project is quite free format.<br>
+The idea is to create something that looks like a time bomb but how exactly is up to you.<br>
 The basis of the bomb is a plastic kitchen trash bin of about 9 or 10 liters.<br>
 The exact make or size is not important as long a balloon blown up inside presses against the sides.<br>
-I just used an old bin I had sitting idly somewhere.
-Next we need an Arduino UNO and a prototype PCB board.
-It is up to you how to mount this on the bin. I used standoff's and screws but I think ty-wraps would also work.<br>
-
+I just used an old bin I had sitting idly somewhere.<br>
+Next we need add some items in the outside of the bin: an Arduino UNO (with prototype PCB board and components) a servo, connector box, batteries, wires, stickers and voila you have created a bomb.<br>
+The look with open electronics, battery cases and connector box was exactly the makeshift time bomb image I was looking for.<br>
+I will describe under Material list which components I used and under Build how I constructed my bomb. 
+But don't be afraid to go with components you already have. You will have a more fun and unique result.<br>
 
 ## Material List
 * Arduino Uno R3
@@ -42,6 +45,27 @@ It is up to you how to mount this on the bin. I used standoff's and screws but I
 * Shrink tube
 * 4 Standoff's, nuts, screws
 * Power plug
+
+## Build
+This is how I built my Balloon Bomb:
+
+### Arduino Uno R3
+The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
+I also chose it because it's cheap, robust and working on 5V.<br>
+
+### Shield
+
+
+
+### Display
+
+### Buzzer
+
+### Button
+
+
+
+
 
 
 
