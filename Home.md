@@ -44,7 +44,7 @@ But don't be afraid to go with components you already have. You will have a more
 * Insulation Tape
 * Shrink tube
 * 4 Standoff's, nuts, screws
-* Power plug
+* Arduino power plug 5.5 mm
 
 ## Build
 This is how I built my Balloon Bomb:
@@ -52,8 +52,28 @@ This is how I built my Balloon Bomb:
 ### Arduino Uno R3
 The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
 I also chose it because it's cheap, robust and working on 5V.<br>
+Making it easy to drive the servo and the buzzer.<br>
+I attached the Arduino with standoffs and used truss screws on the inside of the bin covered with tape to avoid puncturing the balloon. <br>
+
+### Display
+I chose a TM1650 LED display because it looks like it belongs on a bomb.<br>
+There are different versions i had the one with a decimal dot although I don't use this. 
+One with a colon for clock display might work.<br>
+The display is controlled via I2C and so uses pins A4 (SDA) and A5 (SCL)<br>
+
+There are several TM1650 modules available. Mine came with holes on the edges so I could use standoffs to fit it to the PCB.<br>
+But using some other fitting (tyrap, double adhesive, hotglue) will do the job too.
+
+### Buzzer
+
+
+
+### Button
+
+
 
 ### Shield
+The shield pcb is a standard prototype shield I ordered from AliExpress.<br>
 
 
 
