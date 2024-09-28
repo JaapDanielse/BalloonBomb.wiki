@@ -76,19 +76,6 @@ But using some other fitting (tyrap, double adhesive, hotglue) will do the job t
 The shield pcb is a standard prototype shield I ordered from AliExpress.<br>
 
 
-
-### Display
-
-### Buzzer
-
-### Button
-
-
-
-
-
-
-
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
 
 ![Shield Standard](https://github.com/user-attachments/assets/d4e93827-6c9f-4b4c-9805-e9173a786f92)<br>
