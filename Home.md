@@ -61,8 +61,12 @@ There are different versions i had the one with a decimal dot although I don't u
 One with a colon for clock display might work.<br>
 The display is controlled via I2C and so uses pins A4 (SDA) and A5 (SCL)<br>
 
+<img src="https://github.com/user-attachments/assets/3da1e1e1-3ba1-452c-bd96-915c41239327" width="250">    
+<img src="https://github.com/user-attachments/assets/34a083bc-40b6-4369-ab34-0a8a47801fb9" width="250">
+
 There are several TM1650 modules available. Mine came with holes on the edges so I could use standoffs to fit it to the PCB.<br>
-But using some other fitting (tyrap, double adhesive, hotglue) will do the job too.
+But using some other fitting (tyrap, double adhesive, hotglue) will do the job too.<br>
+Unfortunately i didn't have the connector that was used so I soldered extra wires on the print and used those.<br>
 
 ### Buzzer
 
