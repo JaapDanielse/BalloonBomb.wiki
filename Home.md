@@ -49,6 +49,10 @@ But don't be afraid to go with components you already have. You will have a more
 ## Build
 This is how I built my Balloon Bomb:
 
+### Trash Bin
+
+![Balloon S](https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9)
+
 ### Arduino Uno R3
 The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
 I also chose it because it's cheap, robust and working on 5V.<br>
