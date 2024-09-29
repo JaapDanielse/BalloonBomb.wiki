@@ -65,10 +65,11 @@ The display is controlled via I2C and so uses pins A4 (SDA) and A5 (SCL)<br>
 <img src="https://github.com/user-attachments/assets/34a083bc-40b6-4369-ab34-0a8a47801fb9" width="250">
 
 There are several TM1650 modules available. Mine came with holes on the edges so I could use standoffs to fit it to the PCB.<br>
-But using some other fitting (tyrap, double adhesive, hotglue) will do the job too.<br>
-Unfortunately i didn't have the connector that was used so I soldered extra wires on the print and used those.<br>
+But using some other fitting (tie-wrap, double adhesive, hot glue) will do the job too.<br>
+Unfortunately I didn't have the connector that was used so I soldered extra wires on the print and used those.<br>
 
 ### Buzzer
+<img src="https://github.com/user-attachments/assets/7e459dda-5ac0-478f-9383-741f0ea9edcd" width="250">
 
 
 
