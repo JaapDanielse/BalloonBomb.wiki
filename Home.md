@@ -51,7 +51,7 @@ This is how I built my Balloon Bomb:
 
 ### Trash Bin
 
-![Balloon S](https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9)
+<img src="https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9" heigth="250">
 
 ### Arduino Uno R3
 The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
