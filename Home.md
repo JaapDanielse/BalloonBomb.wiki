@@ -86,6 +86,8 @@ The shield pcb is a standard prototype shield I ordered from AliExpress.<br>
 
 ![Shield Standard](https://github.com/user-attachments/assets/d4e93827-6c9f-4b4c-9805-e9173a786f92)<br>
 
+<img src="https://github.com/user-attachments/assets/d96ddda2-30a7-479e-95d8-fbe217622741" width="250"><br>
+
 ## Optional Servo Power Control
 Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
 This caused the balloon, when present, to pop more often than not.<br>
