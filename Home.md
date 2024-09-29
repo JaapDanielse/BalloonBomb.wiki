@@ -79,7 +79,8 @@ Unfortunately I didn't have the connector that was used so I soldered extra wire
 
 ### Shield
 The shield pcb is a standard prototype shield I ordered from AliExpress.<br>
-
+<img src="https://github.com/user-attachments/assets/db64f348-ec48-4f71-9f89-74e9d15bb052" width="250"> 
+<img src="https://github.com/user-attachments/assets/c68ac91a-ca88-4871-bef3-70d573e7516e" width="250">
 
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
 
