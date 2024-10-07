@@ -74,23 +74,31 @@ Unfortunately I didn't have the connector that was used so I soldered extra wire
 
 ### Buzzer
 <img src="https://github.com/user-attachments/assets/7e459dda-5ac0-478f-9383-741f0ea9edcd" width="250">
-
-
+A standard passive piezo buzzer.<br>
 
 ### Button
-
-
+A standard pcb mountable push button.<br>
+If you can't get a green one you need to adapt the defusion manual to the color you have used.<br>
 
 ### Shield
-The shield pcb is a standard prototype shield I ordered from AliExpress.<br>
+The shield pcb is a prototype shield I ordered from AliExpress.<br>
 <img src="https://github.com/user-attachments/assets/db64f348-ec48-4f71-9f89-74e9d15bb052" width="250"> 
-<img src="https://github.com/user-attachments/assets/c68ac91a-ca88-4871-bef3-70d573e7516e" width="250">
+<img src="https://github.com/user-attachments/assets/c68ac91a-ca88-4871-bef3-70d573e7516e" width="250"><br>
+You probably need to use your own pin headers to connect it to the Arduino board.
+Next to the pin headers there is a row of soldering 
 
+
+First the schematics:
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
+
+As you see I added an optional Servo 
 
 ![Shield Standard](https://github.com/user-attachments/assets/d4e93827-6c9f-4b4c-9805-e9173a786f92)<br>
 
 <img src="https://github.com/user-attachments/assets/d96ddda2-30a7-479e-95d8-fbe217622741" width="250"><br>
+
+### Servo
+![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)
 
 ### Connector Box
 <img src="https://github.com/user-attachments/assets/c002801e-5ffa-4703-9b4d-671aabbb837e" height="250"><br>
