@@ -77,6 +77,7 @@ Unfortunately I didn't have the connector that was used so I soldered extra wire
 A standard passive piezo buzzer.<br>
 
 ### Button
+<img src="https://github.com/user-attachments/assets/aee3913e-cf6e-4e52-89ed-8a5a06d3eea4" width="250">
 A standard pcb mountable push button.<br>
 If you can't get a green one you need to adapt the defusion manual to the color you have used.<br>
 
