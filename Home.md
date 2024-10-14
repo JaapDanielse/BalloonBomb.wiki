@@ -73,11 +73,11 @@ But using some other fitting (tie-wrap, double adhesive, hot glue) will do the j
 Unfortunately I didn't have the connector that was used so I soldered extra wires on the print and used those.<br>
 
 ### Buzzer
-<img src="https://github.com/user-attachments/assets/7e459dda-5ac0-478f-9383-741f0ea9edcd" width="250">
+<img src="https://github.com/user-attachments/assets/7e459dda-5ac0-478f-9383-741f0ea9edcd" width="250"><br>
 A standard passive piezo buzzer.<br>
 
 ### Button
-<img src="https://github.com/user-attachments/assets/aee3913e-cf6e-4e52-89ed-8a5a06d3eea4" width="250">
+<img src="https://github.com/user-attachments/assets/aee3913e-cf6e-4e52-89ed-8a5a06d3eea4" width="250"><br>
 A standard pcb mountable push button.<br>
 If you can't get a green one you need to adapt the defusion manual to the color you have used.<br>
 
