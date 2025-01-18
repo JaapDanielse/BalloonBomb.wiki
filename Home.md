@@ -95,21 +95,28 @@ Next to the pin headers there is a row of soldering islands making it easy to
 First the schematics:
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
 
-As you see I added an optional Servo 
+As you see I added an optional Servo Power control. See description below.
+As indicated by optional, it is not necessary but it avoids the bomb exploding on startup unintentionally.
 
 ![Shield Standard](https://github.com/user-attachments/assets/d4e93827-6c9f-4b4c-9805-e9173a786f92)<br>
 
 <img src="https://github.com/user-attachments/assets/d96ddda2-30a7-479e-95d8-fbe217622741" width="250"><br>
 
 ### Servo
+A standard cheap 9g servo. When a pin is attached to the horn it acts as the bombs detonator by puncturing the balloon. 
 ![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)
 
 ### Connector Box
+A simple plastic box to mount the the banana-plug sockets into. 
+I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of about 10 x 6 x 3 cm. will do. 
 <img src="https://github.com/user-attachments/assets/c002801e-5ffa-4703-9b4d-671aabbb837e" height="250"><br>
+
+Inside the wires connected to the banana plugs are soldered together and connected to ground while the sockets are connected to D2 (yellow), D3(green), D4(blue), D5(red) and D6(black). The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
+See schematic.
 
 ### Serial Number
 <img src="https://github.com/user-attachments/assets/74422561-090e-49dd-9931-fb0963f2e291" width="250"><br>
-
+The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
 
 ## Optional Servo Power Control
 Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
