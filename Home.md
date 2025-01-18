@@ -50,6 +50,9 @@ But don't be afraid to go with components you already have. You will have a more
 This is how I built my Balloon Bomb:
 
 ### Trash Bin
+The kitchen trash bin I used is between 9 an 10 liters. When blown up inside a baloon pushes against the sides.
+I used the top to make it look more like a bomb. But that is only cosmetic.
+You can use it as-is or tinker something yourself. I made my top as open as possible to have the loudest "bang".
 
 <img src="https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9" height="250">
 
@@ -78,7 +81,7 @@ A standard passive piezo buzzer.<br>
 
 ### Button
 <img src="https://github.com/user-attachments/assets/aee3913e-cf6e-4e52-89ed-8a5a06d3eea4" width="250"><br>
-A standard pcb mountable push button.<br>
+A standard pcb mountable push button. This one is blue but for the project you need a green one.<br>
 If you can't get a green one you need to adapt the defusion manual to the color you have used.<br>
 
 ### Shield
@@ -86,7 +89,7 @@ The shield pcb is a prototype shield I ordered from AliExpress.<br>
 <img src="https://github.com/user-attachments/assets/db64f348-ec48-4f71-9f89-74e9d15bb052" width="250"> 
 <img src="https://github.com/user-attachments/assets/c68ac91a-ca88-4871-bef3-70d573e7516e" width="250"><br>
 You probably need to use your own pin headers to connect it to the Arduino board.
-Next to the pin headers there is a row of soldering 
+Next to the pin headers there is a row of soldering islands making it easy to 
 
 
 First the schematics:
