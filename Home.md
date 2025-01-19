@@ -107,7 +107,7 @@ A standard cheap 9g servo. When a pin is attached to the horn it acts as the bom
 
 ### Connector Box
 A simple plastic box to mount the the banana-plug sockets into. 
-I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of about 10 x 6 x 3 cm. will do. 
+I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of about 10 x 6 x 3 cm. will do.<br> 
 <img src="https://github.com/user-attachments/assets/c002801e-5ffa-4703-9b4d-671aabbb837e" height="250"><br>
 
 Inside the wires connected to the banana plugs are soldered together and connected to ground while the sockets are connected to D2 (yellow), D3(green), D4(blue), D5(red) and D6(black). The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
