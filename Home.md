@@ -103,9 +103,8 @@ As indicated by optional, it is not necessary but it avoids the bomb exploding o
 
 ### Servo
 A standard cheap 9g servo. When a pin is attached to the horn it acts as the bombs detonator by puncturing the balloon. 
-![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)  
-![ServoPin](https://github.com/user-attachments/assets/a8cce5e8-577f-4ce9-a77e-46e89d3abc4d)
-
+![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)
+<img src="https://github.com/user-attachments/assets/a8cce5e8-577f-4ce9-a77e-46e89d3abc4d" width="250"><br>  
 
 ### Connector Box
 A simple plastic box to mount the the banana-plug sockets into. 
