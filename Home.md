@@ -111,7 +111,7 @@ Of course hole in the bin is needed allow the pin to reach the balloon.<br>
 
 The servo control in rest is at 0 degrees and to detonate 30 degrees.<br>
 It may require some adjustment of the servo parameters to adjust for your implementation.
-You can find the servo values in Device.ino in 
+You can find the servo values in Device.ino in the function Detonate().
 ```
   const int ServoRest = 0;
   const int ServoSting = 30;
@@ -120,6 +120,7 @@ You can find the servo values in Device.ino in
 ### Connector Box
 A simple plastic box to mount the the banana-plug sockets into. 
 I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of about 10 x 6 x 3 cm. will do.<br> 
+
 <img src="https://github.com/user-attachments/assets/c002801e-5ffa-4703-9b4d-671aabbb837e" height="250"><br>
 
 Inside the wires connected to the banana plugs are soldered together and connected to ground while the sockets are connected to D2 (yellow), D3(green), D4(blue), D5(red) and D6(black). The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
@@ -140,5 +141,38 @@ Ground is connected to Source (S) and the servo's ground lead is connected to Dr
 In the software the Servo is now switched on just before detonation.<br>
 The connections in the shield for this option are just a little bit different from the one without:<br>
 ![Shield Optional Servo Pwr Ctrl](https://github.com/user-attachments/assets/78458ee0-3328-4aae-b68b-ac1c2d743b47)<br>
+
+## VirtualPanel
+Baloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of me.<br>
+It is a generic panel for experiments and prototyping and here used as interface  for the bomb.<br>
+You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases find an extensive description including intallation description here: https://github.com/JaapDanielse/VirtualPanel/wiki 
+
+
+
+
+## Arduino Sketch
+
+
+
+The Arduino Sketch consists of 11 .ino files:
+
+|Ino file|Description|
+|:---------|:-----------------------|
+|BalloonBomb.ino | Main sketch. Contains setup() and loop()|
+|Device.ino | Hardware control. Display, Servo, Button, Beeper, Connector panel |
+|Settings.ino | Handles data that is retained over time: Current Level, Set Counter value, Set modules |
+|EepromSav.ino | Saves Settings data to Eeprom |
+|Panel.ino | VirtualPanel generic code used over all PanelMod  |
+|PanelNoMod.ino | VirtualPanel, Panel when no puzzle is shown |
+|PanelModA.ino | VirtualPanel, Panel for puzzle A|
+|PanelModB.ino | VirtualPanel, Panel for puzzle B|
+|PanelModC.ino | VirtualPanel, Panel for puzzle C|
+|PanelModD.ino | VirtualPanel, Panel for puzzle D|
+|PanelModE.ino | VirtualPanel, Panel for puzzle E|
+
+When compiling I got some unused parameter warnings. These originate in the arduino core and can be ignored.
+
+
+## VirtualPanel
 
 
