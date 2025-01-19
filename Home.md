@@ -1,32 +1,31 @@
 # Balloon Bomb
 ![BaloonBombS](https://github.com/user-attachments/assets/1338bd38-ee01-40ba-854b-d32ad8701a5a)<br>
 Balloon Bomb is a fun project that will blow you away. It is inspired by and based on the popular online game "Keep talking and Nobody Explodes" but with a physical bomb you can build yourself.<br>
-The bomb has as “explosive” a balloon that is punctured by a pin if time has expired or too many mistakes have been made.<br>
-To disarm the bomb must be connected to a PC where the "Timed Explosive Device Analyzer" runs.<br>
-This actually is another project of mine called VirtualPanel which provides a user interface to the Arduino running on Windows.
+The bomb uses a balloon as it's “explosive” which is popped/punctured by a pin when time has expired or too many mistakes have been made.<br>
+To disarm the bomb it must be connected to a PC on which the "Timed Explosive Device Analyzer" runs.<br>
+This actually is another project of mine called "VirtualPanel" which provides a user interface for the Arduino running on Windows.
 
-The bomb must be defused by teamwork.<br>
-One or two of the participants sit with the PC and the bomb and the other team members, at a distance, hold the defusion manual.<br>
-The game is mainly about communicating efficiently. The participants at the PC and bomb indicate which module is to be
-played, and the participants with the manual then look up what is to be done and tell that to the players at the PC and bomb.<br>
-The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
+The bomb must be defused through teamwork.<br>
+One or two of the participants work on the TEDA, on the PC and the bomb and the other team members, at a distance, reading the defusion manual.<br>
+The game is about communicating efficiently. The bomb defusers indicate which module is to be played, and the participants with the manual then look up what to do and communicate this to the defusers.<br>
+The timer starts as soon as the bomb is connected to the TEDA the counter is set to a time depending on the complexity of the bomb.<br> 
 
 I used some of the ideas from "keep talking" but took care not to violate copyright.
 
 The Bomb Defusion Manual is included in the release package in English and Dutch.<br>
-The English version is also here:
+For reference, the English version:
 [Bomb Defusal Manual_V2.16.pdf](https://github.com/user-attachments/files/18468651/Bomb.Defusal.Manual_V2.16.pdf)
 
 
 ## Construction
 Building this project is quite free format.<br>
-The idea is to create something that looks like a time bomb but how exactly is up to you.<br>
-The basis of the bomb is a plastic kitchen trash bin of about 9 or 10 liters.<br>
+The idea is to create something that looks like a time-bomb but how exactly is up to you.<br>
+The basis of the bomb is a plastic trash bin of about 9 or 10 liters.<br>
 The exact make or size is not important as long a balloon blown up inside presses against the sides.<br>
 I just used an old bin I had sitting idly somewhere.<br>
-Next we need add some items in the outside of the bin: an Arduino UNO (with prototype PCB board and components) a servo, connector box, batteries, wires, stickers and voila you have created a bomb.<br>
-The look with open electronics, battery cases and connector box was exactly the makeshift time bomb image I was looking for.<br>
-I will describe under Material list which components I used and under Build how I constructed my bomb. 
+Next we need to add some items to the outside of the bin: an Arduino UNO (with prototype PCB board and components) a servo, connector box, batteries, wires, stickers and voila you have created a bomb.<br>
+The look with open electronics, battery cases and connector box was exactly the makeshift time bomb look I was looking for.<br>
+Under "Materials list" you can find which components I used and under Build how I have constructed my bomb. 
 But don't be afraid to go with components you already have. You will have a more fun and unique result.<br>
 
 ## Material List
@@ -39,7 +38,7 @@ But don't be afraid to go with components you already have. You will have a more
 * 2 x 2 Slot AA Battery Case or 4 Slot AA Battery Case
 * 5 x multi colored banana plug with sockets 
 * Project Box approx. 100 x 60 x 30 mm.
-* Kitchen Trash Bin about 9 liter
+* Trash Bin about 9 liter
 * Wires
 * Tie-wraps
 * Double adhesive tape
@@ -57,23 +56,23 @@ But don't be afraid to go with components you already have. You will have a more
 This is how I built my Balloon Bomb:
 
 ### Trash Bin
-The kitchen trash bin I used is between 9 an 10 liters. When blown up inside a baloon pushes against the sides.
-I used the top to make it look more like a bomb. But that is only cosmetic.
-You can use it as-is or tinker something yourself. I made my top as open as possible to have the loudest "bang".
+The kitchen trash bin I used is between 9 an 10 liters. When blown up inside a balloon pushes against the sides.
+I used the top to make it look more like a bomb, but that is only cosmetic.
+You can use it as-is or tinker something like I did. I made my top as open as possible to have the loudest "BANG".
 
 <img src="https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9" height="250"> 
 <img src="https://github.com/user-attachments/assets/b2ec9908-c405-478e-a09d-cffb7eeeae65" height="250"> 
 
 ### Arduino Uno R3
 The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
-I also chose it because it's cheap, robust and working on 5V.<br>
+I also used this because of its low price, robust and working on 5V.<br>
 Making it easy to drive the servo and the buzzer.<br>
 I attached the Arduino with standoffs and used truss screws on the inside of the bin covered with tape to avoid puncturing the balloon. <br>
 
 ### Display
 I chose a TM1650 LED display because it looks like it belongs on a bomb.<br>
-There are different versions i had the one with a decimal dot although I don't use this. 
-One with a colon for clock display might work.<br>
+There are different versions, I had the one with a decimal point although I don't use this. 
+One with a colon for clock display might also work.<br>
 The display is controlled via I2C and so uses pins A4 (SDA) and A5 (SCL)<br>
 
 <img src="https://github.com/user-attachments/assets/3da1e1e1-3ba1-452c-bd96-915c41239327" width="250">    
@@ -110,12 +109,12 @@ As indicated by optional, it is not necessary but it avoids the bomb exploding o
 <img src="https://github.com/user-attachments/assets/d96ddda2-30a7-479e-95d8-fbe217622741" width="250"><br>
 
 ### Servo
-A standard cheap 9g servo. When a pin is attached to the horn it acts as the bombs detonator by puncturing the balloon. 
+A standard cheap 9g servo. When a pin is attached to the horn it acts as the bomb's detonator by puncturing the balloon. 
 ![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)
 <img src="https://github.com/user-attachments/assets/a8cce5e8-577f-4ce9-a77e-46e89d3abc4d" width="250"><br>
-Be aware that some pins are made of steel and therefore quit brittle. 
+Be aware that some pins are made of steel and therefore quite brittle. 
 I found some pins made of iron which could easily be bent through the servo horn.<br>
-Of course hole in the bin is needed allow the pin to reach the balloon.<br>
+Of course a hole in the bin is needed to allow the pin to reach the balloon.<br>
 
 The servo control in rest is at 0 degrees and to detonate 30 degrees.<br>
 It may require some adjustment of the servo parameters to adjust for your implementation.
@@ -126,7 +125,7 @@ You can find the servo values in Device.ino in the function Detonate().
 ```
 
 ### Connector Box
-A simple plastic box to mount the the banana-plug sockets into. 
+A simple plastic box to mount the banana-plug sockets into. 
 I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of about 10 x 6 x 3 cm. will do.<br> 
 
 <img src="https://github.com/user-attachments/assets/c002801e-5ffa-4703-9b4d-671aabbb837e" height="250"><br>
@@ -136,12 +135,12 @@ See schematic.
 
 ### Serial Number
 <img src="https://github.com/user-attachments/assets/74422561-090e-49dd-9931-fb0963f2e291" width="250"><br>
-The serial number is needed as input for some of the puzzles. To comply with the puzzle descriptions in the "Bomb defusal manual" it must be an odd number. You can make up the rest yourself or rewrite the puzzles to use an other type of serial.
+The serial number is needed as input for some of the puzzles. To comply with the puzzle descriptions in the "Bomb defusal manual" it must be an odd number. You can make up the rest yourself.
 
 ## Optional Servo Power Control
-Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
-This caused the balloon, when present, to pop more often than not.<br>
-Now is easy to avoid this problem by powering up first and blowing up the balloon later.<br>
+Initially I connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
+This, now and again, caused the balloon to pop.<br>
+It's fairly easy to avoid this problem by powering up first and blowing up the balloon later.<br>
 But I didn't like it and I had some 2N7000 FET's lying around.<br>
 The 2N7000 is an N-channel MOSFET and can be used as a switch in the ground lead.<br>
 I put one in the ground connection to the Servo and connected the D10 pin to the gate (G). 
@@ -151,13 +150,13 @@ The connections in the shield for this option are just a little bit different fr
 ![Shield Optional Servo Pwr Ctrl](https://github.com/user-attachments/assets/78458ee0-3328-4aae-b68b-ac1c2d743b47)<br>
 
 ## VirtualPanel
-Baloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of me.<br>
-It is a generic panel for experiments and prototyping and here used as interface  for the bomb.<br>
+Balloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of mine.<br>
+It is a generic panel for experiments and prototyping and used here as interface for the bomb.<br>
 You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases<br>
-And find an extensive description including intallation description here: https://github.com/JaapDanielse/VirtualPanel/wiki
+And find an extensive description including installation description here: https://github.com/JaapDanielse/VirtualPanel/wiki
 
 VirtualPanel allows you to configure a setup selecting pre-existing buttons and panels.<br>
-In the bomb I used a different setup for each puzzle. This uses the VirtualPanel functionality to setup for another layout and reset to put  it in effect.<br>
+In the bomb I used a different setup for each puzzle. This uses the VirtualPanel functionality to set up for another layout and reset to put it in effect.<br>
 In the bomb sketch the PanelModx.ino files each define a setup for a specific layout.
 
 ## Arduino Sketch
@@ -177,5 +176,5 @@ The Arduino Sketch consists of 11 .ino files:
 |PanelModD.ino | VirtualPanel, Panel for puzzle D|
 |PanelModE.ino | VirtualPanel, Panel for puzzle E|
 
-When compiling I got some unused parameter warnings. These originate in the arduino core and can be ignored.
+When compiling I got some unused parameter warnings. These originate in the Arduino core and can be ignored.
 
