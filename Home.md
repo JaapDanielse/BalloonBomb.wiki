@@ -11,6 +11,12 @@ The game is mainly about communicating efficiently. The participants at the PC a
 played, and the participants with the manual then look up what is to be done and tell that to the players at the PC and bomb.<br>
 The timer starts at a high number but as soon as the bomb is connected to the PC software the counter changes to a time depending on the complexity of the bomb.<br> 
 
+I used some of the ideas from "keep talking" but took care not to violate copyright.
+
+The Bomb Defusion Manual is included in the release package in English and Dutch. The English version is also here:
+[Bomb Defusal Manual_V2.16.pdf](https://github.com/user-attachments/files/18468651/Bomb.Defusal.Manual_V2.16.pdf)
+
+
 ## Construction
 Building this project is quite free format.<br>
 The idea is to create something that looks like a time bomb but how exactly is up to you.<br>
