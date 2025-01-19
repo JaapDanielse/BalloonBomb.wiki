@@ -104,7 +104,18 @@ As indicated by optional, it is not necessary but it avoids the bomb exploding o
 ### Servo
 A standard cheap 9g servo. When a pin is attached to the horn it acts as the bombs detonator by puncturing the balloon. 
 ![Servo-SG90](https://github.com/user-attachments/assets/38cfee38-16f0-4cda-a2c9-e291db387020)
-<img src="https://github.com/user-attachments/assets/a8cce5e8-577f-4ce9-a77e-46e89d3abc4d" width="250"><br>  
+<img src="https://github.com/user-attachments/assets/a8cce5e8-577f-4ce9-a77e-46e89d3abc4d" width="250"><br>
+Be aware that some pins are made of steel and therefore quit brittle. 
+I found some pins made of iron which could easily be bent through the servo horn.<br>
+Of course hole in the bin is needed allow the pin to reach the balloon.<br>
+
+The servo control in rest is at 0 degrees and to detonate 30 degrees.<br>
+It may require some adjustment of the servo parameters to adjust for your implementation.
+You can find the servo values in Device.ino in 
+```
+  const int ServoRest = 0;
+  const int ServoSting = 30;
+```
 
 ### Connector Box
 A simple plastic box to mount the the banana-plug sockets into. 
