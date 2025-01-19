@@ -13,7 +13,8 @@ The timer starts at a high number but as soon as the bomb is connected to the PC
 
 I used some of the ideas from "keep talking" but took care not to violate copyright.
 
-The Bomb Defusion Manual is included in the release package in English and Dutch. The English version is also here:
+The Bomb Defusion Manual is included in the release package in English and Dutch.<br>
+The English version is also here:
 [Bomb Defusal Manual_V2.16.pdf](https://github.com/user-attachments/files/18468651/Bomb.Defusal.Manual_V2.16.pdf)
 
 
