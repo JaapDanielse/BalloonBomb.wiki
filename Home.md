@@ -88,9 +88,8 @@ If you can't get a green one you need to adapt the defusion manual to the color 
 The shield pcb is a prototype shield I ordered from AliExpress.<br>
 <img src="https://github.com/user-attachments/assets/db64f348-ec48-4f71-9f89-74e9d15bb052" width="250"> 
 <img src="https://github.com/user-attachments/assets/c68ac91a-ca88-4871-bef3-70d573e7516e" width="250"><br>
-You probably need to use your own pin headers to connect it to the Arduino board.
-Next to the pin headers there is a row of soldering islands making it easy to 
-
+You probably need to use your own pin headers to connect it to the Arduino board.<br>
+Next to the pin headers there is a row of soldering islands making it easy to connect leads.<br>
 
 First the schematics:
 ![BalloonBomb Schematics](https://github.com/user-attachments/assets/38f7b4e5-e4bb-4c72-a54b-2344a252babe)
@@ -116,7 +115,7 @@ See schematic.
 
 ### Serial Number
 <img src="https://github.com/user-attachments/assets/74422561-090e-49dd-9931-fb0963f2e291" width="250"><br>
-The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
+The serial number is needed as input for some of the puzzles. To comply with the puzzle descriptions in the "Bomb defusal manual" it must be an odd number. You can make up the rest yourself or rewrite the puzzles to use an other type of serial.
 
 ## Optional Servo Power Control
 Initially I built connected the (detonator) servo directly to VIN and GND. This however caused the servo to shudder during power up.
