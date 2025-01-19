@@ -54,7 +54,8 @@ The kitchen trash bin I used is between 9 an 10 liters. When blown up inside a b
 I used the top to make it look more like a bomb. But that is only cosmetic.
 You can use it as-is or tinker something yourself. I made my top as open as possible to have the loudest "bang".
 
-<img src="https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9" height="250">
+<img src="https://github.com/user-attachments/assets/0ac3fa6d-4a9a-4ded-9e8f-46cc96b557b9" height="250"> 
+<img src="https://github.com/user-attachments/assets/b2ec9908-c405-478e-a09d-cffb7eeeae65" height="250"> 
 
 ### Arduino Uno R3
 The Arduino Uno is a prominent object on the Bomb. With flickering led's visible through the shield.<br>
