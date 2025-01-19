@@ -146,7 +146,7 @@ The connections in the shield for this option are just a little bit different fr
 ## VirtualPanel
 Baloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of me.<br>
 It is a generic panel for experiments and prototyping and here used as interface  for the bomb.<br>
-You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases<br
+You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases<br>
 And find an extensive description including intallation description here: https://github.com/JaapDanielse/VirtualPanel/wiki
 
 VirtualPanel allows you to configure a setup selecting pre-existing buttons and panels.<br>
