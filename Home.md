@@ -151,18 +151,21 @@ The connections in the shield for this option are just a little bit different fr
 
 
 ## TM1650 Led display library
-
+To control the TM1650 LED display you need to install a library for this.
+Under library manager search for "TM1650" and select "install" on the TM1550 by Anatoli Arkhipenko.
 ![image](https://github.com/user-attachments/assets/38192c9e-a2c5-4db7-89f6-f7b3ac37a2ed)
-
-
 
 ## VirtualPanel
 Balloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of mine.<br>
 It is a generic panel for experiments and prototyping and used here as interface for the bomb.<br>
-You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases<br>
-![image](https://github.com/user-attachments/assets/e8302ee9-4d82-4da1-85d9-5d60fea00ad9)
+You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases (the latest one)<br>
+And install it selecting:  "Sketch > Include library > Add Zip. Library" then select the downloaded zip.<br>
+![image](https://github.com/user-attachments/assets/50c27550-3d2a-4d20-90f7-e9575c963dc6)<br>
+After installation you can find the library in Documents\Arduino\libraries\VirtualPanel\ this folder contains a folder exe where you find the VirtualPanel executable.<br>
+When you run this it will start searching for an Arduino board which uses VirtualPanel<br>
+Just for fun I added a Bomb icon using a shortcut. You will find the icon in the bomb release package. 
 
-And find an extensive description including installation description here: https://github.com/JaapDanielse/VirtualPanel/wiki
+Additional info on VirtualPanel: https://github.com/JaapDanielse/VirtualPanel/wiki
 
 VirtualPanel allows you to configure a setup selecting pre-existing buttons and panels.<br>
 In the bomb I used a different setup for each puzzle. This uses the VirtualPanel functionality to set up for another layout and reset to put it in effect.<br>
