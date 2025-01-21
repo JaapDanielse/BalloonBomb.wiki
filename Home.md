@@ -149,10 +149,19 @@ In the software the Servo is now switched on just before detonation.<br>
 The connections in the shield for this option are just a little bit different from the one without:<br>
 ![Shield Optional Servo Pwr Ctrl](https://github.com/user-attachments/assets/78458ee0-3328-4aae-b68b-ac1c2d743b47)<br>
 
+
+## TM1650 Led display library
+
+![image](https://github.com/user-attachments/assets/38192c9e-a2c5-4db7-89f6-f7b3ac37a2ed)
+
+
+
 ## VirtualPanel
 Balloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of mine.<br>
 It is a generic panel for experiments and prototyping and used here as interface for the bomb.<br>
 You can download the software here https://github.com/JaapDanielse/VirtualPanel/releases<br>
+![image](https://github.com/user-attachments/assets/e8302ee9-4d82-4da1-85d9-5d60fea00ad9)
+
 And find an extensive description including installation description here: https://github.com/JaapDanielse/VirtualPanel/wiki
 
 VirtualPanel allows you to configure a setup selecting pre-existing buttons and panels.<br>
