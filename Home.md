@@ -153,7 +153,8 @@ The connections in the shield for this option are just a little bit different fr
 ## TM1650 Led display library
 To control the TM1650 LED display you need to install a library for this.
 Under library manager search for "TM1650" and select "install" on the TM1550 by Anatoli Arkhipenko. (thans Anatoli!)<br>
-![image](https://github.com/user-attachments/assets/38192c9e-a2c5-4db7-89f6-f7b3ac37a2ed)
+
+![image](https://github.com/user-attachments/assets/3a86b995-3ecd-4cc1-8709-bb8232d1825d)
 
 ## VirtualPanel
 Balloon Bomb uses VirtualPanel as "Timed Explosive Device Analyzer". Virtual Panel is another project of mine.<br>
@@ -165,7 +166,6 @@ And install it selecting:  "Sketch > Include library > Add Zip. Library" then se
 
 After installation you can find the library in Documents\Arduino\libraries\VirtualPanel\ this folder contains a folder exe where you find the VirtualPanel.exe executable.<br>
 When you run this it will start searching for an Arduino board which uses VirtualPanel<br>
-Just for fun I added a Bomb icon using a shortcut. You will find the icon in the bomb release package. 
 
 Additional info on VirtualPanel: https://github.com/JaapDanielse/VirtualPanel/wiki
 
@@ -173,8 +173,11 @@ VirtualPanel allows you to configure a setup selecting pre-existing buttons and 
 In the bomb I used a different setup for each puzzle. This uses the VirtualPanel functionality to set up for another layout and reset to put it in effect.<br>
 In the bomb sketch the PanelModx.ino files each define a setup for a specific layout.
 
-## Arduino Sketch
-The Arduino Sketch consists of 11 .ino files:
+## BalloonBomb Sketch
+The Arduino Sketch consists of 11 .ino files. You will find these in the BalloonBomb release zip.
+Just unzip on a convenient location and start the Arduino IDE from within the BalloonBomb Folder by double clicking on one of the ino files.
+Then compile and upload.<br>
+Dont forget to close IDE's serial monitor. It will block connecting VirtualPanel.
 
 |Ino file|Description|
 |:---------|:-----------------------|
