@@ -50,7 +50,7 @@ But don't be afraid to go with components you already have. You will have a more
 * Insulation Tape
 * Shrink tube
 * 4 Standoff's, nuts, screws
-* Arduino power plug 5.5 mm
+* Arduino power plug 5.5 x 2.1mm 
 
 ## Build
 This is how I built my Balloon Bomb:
