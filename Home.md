@@ -15,7 +15,7 @@ I used some of the ideas from "keep talking" but took care not to violate copyri
 The Bomb Defusion Manual is included in the release package in English and Dutch.<br>
 For reference, the English version:
 [Bomb Defusal Manual_V2.16.pdf](https://github.com/user-attachments/files/18468651/Bomb.Defusal.Manual_V2.16.pdf)
-
+<a href="https://github.com/user-attachments/files/18468651/Bomb.Defusal.Manual_V2.16.pdf#page=0">PDF</a>
 
 ## Construction
 Building this project is quite free format.<br>
