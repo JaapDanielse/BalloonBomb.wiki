@@ -131,6 +131,12 @@ I had this one (sold on Aliexpress) lying around, but any sturdy plastic box of 
 
 Inside the wires connected to the banana plugs are soldered together and connected to ground while the sockets are connected to D2 (yellow), D3(green), D4(blue), D5(red) and D6(black). The color assignment is important to comply with the puzzle description in the "Bomb defusal manual".
 See schematic.
+The box is attached to the backside of the bomb using double adhesive tape. I made a custom cable out of separate wires held together with shrink tube and attached to the bomb with zip-ties. It connects to the shield using a pin header as connector.
+
+### Battery holder
+The bomb runs stand-alone powered by 4 AA penlights. I used 2 x 2 battery because that is what I had.
+If you have a four battery holder that is fine as well of course. 
+The Battery holder connects to the Arduino via a standard power plug (5.5 x 2.1mm).
 
 ### Serial Number
 <img src="https://github.com/user-attachments/assets/74422561-090e-49dd-9931-fb0963f2e291" width="250"><br>
