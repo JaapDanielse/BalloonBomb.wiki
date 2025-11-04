@@ -157,7 +157,7 @@ The connections in the shield for this option are just a little bit different fr
 
 ## TM1650 Led display library
 To control the TM1650 LED display you need to install a library for this.
-Under library manager search for "TM1650" and select "install" on the TM1550 by Anatoli Arkhipenko. (thanks Anatoli!)<br>
+Under library manager search for "TM1650" and select "install" on the TM1650 by Anatoli Arkhipenko. (thanks Anatoli!)<br>
 
 ![image](https://github.com/user-attachments/assets/3a86b995-3ecd-4cc1-8709-bb8232d1825d)
 
